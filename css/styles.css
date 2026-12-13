@@ -380,10 +380,10 @@ h1{
 
 .about-text{
 
-    max-width:640px;
+    max-width:800px;
 
     color:var(--muted);
-    font-size:15.5px;
+    font-size:14px;
 
 }
 
